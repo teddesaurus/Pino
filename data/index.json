@@ -3,16 +3,16 @@
   "source": "Pino public API",
   "timestamp_basis": "real-world UTC source timestamps",
   "creative_labels": "candidate regex unless reviewed=1",
-  "state_rows": 337,
-  "action_rows": 346,
+  "state_rows": 442,
+  "action_rows": 435,
   "files": [
     {
       "path": "data/state/2026-12-12.csv",
-      "rows": 337
+      "rows": 442
     },
     {
       "path": "data/actions/2026-12-12.csv",
-      "rows": 346
+      "rows": 435
     }
   ]
 }
