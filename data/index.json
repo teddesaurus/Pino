@@ -1,18 +1,52 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "source": "Pino public API",
-  "timestamp_basis": "real-world UTC source timestamps",
+  "timestamp_basis": "UTC; state/actions source time; additional tables observation time with separate source timestamps where available",
   "creative_labels": "candidate regex unless reviewed=1",
-  "state_rows": 616,
-  "action_rows": 639,
+  "state_rows": 621,
+  "action_rows": 645,
+  "table_rows": {
+    "state": 621,
+    "actions": 645,
+    "projects": 1,
+    "stories": 8,
+    "environment": 1,
+    "purse": 1,
+    "purchases": 6,
+    "coverage": 8
+  },
   "files": [
     {
       "path": "data/state/2026-12-12.csv",
-      "rows": 616
+      "rows": 621
     },
     {
       "path": "data/actions/2026-12-12.csv",
-      "rows": 639
+      "rows": 645
+    },
+    {
+      "path": "data/projects/2026-12-12.csv",
+      "rows": 1
+    },
+    {
+      "path": "data/stories/2026-12-12.csv",
+      "rows": 8
+    },
+    {
+      "path": "data/environment/2026-12-12.csv",
+      "rows": 1
+    },
+    {
+      "path": "data/purse/2026-12-12.csv",
+      "rows": 1
+    },
+    {
+      "path": "data/purchases/2026-12-12.csv",
+      "rows": 6
+    },
+    {
+      "path": "data/coverage/2026-12-12.csv",
+      "rows": 8
     }
   ]
 }
