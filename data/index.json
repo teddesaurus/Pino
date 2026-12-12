@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "source": "Pino public API",
+  "timestamp_basis": "real-world UTC source timestamps",
+  "creative_labels": "candidate regex unless reviewed=1",
+  "state_rows": 141,
+  "action_rows": 165,
+  "files": [
+    {
+      "path": "data/state/2026-12-12.csv",
+      "rows": 141
+    },
+    {
+      "path": "data/actions/2026-12-12.csv",
+      "rows": 165
+    }
+  ]
+}
