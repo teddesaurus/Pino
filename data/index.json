@@ -3,50 +3,82 @@
   "source": "Pino public API",
   "timestamp_basis": "UTC; state/actions source time; additional tables observation time with separate source timestamps where available",
   "creative_labels": "candidate regex unless reviewed=1",
-  "state_rows": 981,
-  "action_rows": 936,
+  "state_rows": 1101,
+  "action_rows": 1054,
   "table_rows": {
-    "state": 981,
-    "actions": 936,
-    "projects": 37,
-    "stories": 296,
-    "environment": 37,
-    "purse": 13,
-    "purchases": 78,
-    "coverage": 1041
+    "state": 1101,
+    "actions": 1054,
+    "projects": 49,
+    "stories": 392,
+    "environment": 49,
+    "purse": 17,
+    "purchases": 102,
+    "coverage": 1387
   },
   "files": [
     {
       "path": "data/state/2026-12-12.csv",
-      "rows": 981
+      "rows": 1009
+    },
+    {
+      "path": "data/state/2026-12-13.csv",
+      "rows": 92
     },
     {
       "path": "data/actions/2026-12-12.csv",
-      "rows": 936
+      "rows": 970
+    },
+    {
+      "path": "data/actions/2026-12-13.csv",
+      "rows": 84
     },
     {
       "path": "data/projects/2026-12-12.csv",
-      "rows": 37
+      "rows": 39
+    },
+    {
+      "path": "data/projects/2026-12-13.csv",
+      "rows": 10
     },
     {
       "path": "data/stories/2026-12-12.csv",
-      "rows": 296
+      "rows": 312
+    },
+    {
+      "path": "data/stories/2026-12-13.csv",
+      "rows": 80
     },
     {
       "path": "data/environment/2026-12-12.csv",
-      "rows": 37
+      "rows": 39
+    },
+    {
+      "path": "data/environment/2026-12-13.csv",
+      "rows": 10
     },
     {
       "path": "data/purse/2026-12-12.csv",
       "rows": 13
     },
     {
+      "path": "data/purse/2026-12-13.csv",
+      "rows": 4
+    },
+    {
       "path": "data/purchases/2026-12-12.csv",
       "rows": 78
     },
     {
+      "path": "data/purchases/2026-12-13.csv",
+      "rows": 24
+    },
+    {
       "path": "data/coverage/2026-12-12.csv",
-      "rows": 1041
+      "rows": 1115
+    },
+    {
+      "path": "data/coverage/2026-12-13.csv",
+      "rows": 272
     }
   ]
 }
